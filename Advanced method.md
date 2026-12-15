@@ -9,7 +9,8 @@
 <br>
 
 [README](README.md) •
-[Beginner Method](Beginner%20Method.md)
+[Beginner Method](Beginner%20Method.md) •
+[Custom ROM](About%20Custom%20ROM.md)
 
 </div>
 
@@ -21,7 +22,7 @@
 > This section is for people who want full root access (Magisk, KernelSU, or APatch) instead of — or in addition to — the beginner method. You can still keep the Play Store if you prefer; rooting does not require removing it. **Complete the [beginner method](Beginner%20Method.md) only as far as needed before starting the advanced path.**
 
 ```mermaid
-flowchart TD
+flowchart LR
     A([⚙️ Dev Options + USB Debugging<br/>completed in Beginner Step 5]) --> B([💻 adb devices])
     B --> C([🔁 adb reboot bootloader])
     C --> D([🔓 fastboot oem unlock])
@@ -132,13 +133,25 @@ General flow (follow your chosen tool's own guide for exact details):
    ```
 
 
-5. Reboot:
+5. Set the active slot to **A**:
+
+   ```bash
+   fastboot --set-active=a
+   ```
+
+6. Format the userdata partition:
+
+   ```bash
+   fastboot format userdata
+   ```
+
+7. Reboot:
 
    ```bash
    fastboot reboot
    ```
 
-6. Open the rooting app you installed and confirm it detects root successfully.
+8. Open the rooting app you installed and confirm it detects root successfully.
 
 <div align="right"><a href="#-lava-s91-tablet">⬆ back to top</a></div>
 
@@ -159,5 +172,7 @@ General flow (follow your chosen tool's own guide for exact details):
 <div align="right">
 
 [⬅️ Back to README](README.md) • [📘 Beginner Method](Beginner%20Method.md)
+
+Questions about the guide? Ask the [Lava S91 community on Telegram](https://t.me/Lava_S91).
 
 </div>

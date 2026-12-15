@@ -9,7 +9,8 @@
 <br>
 
 [README](README.md) •
-[Advanced Method](Advanced%20method.md)
+[Advanced Method](Advanced%20method.md) •
+[Custom ROM](About%20Custom%20ROM.md)
 
 </div>
 
@@ -19,6 +20,26 @@
 > **You will not be able to use the Google Play Store after Step 4.**
 >
 > Use Aurora Store in Step 7 for apps from the Play catalog without an account if you sign in anonymously.
+
+## Setup Flow
+
+```mermaid
+flowchart LR
+    A([1. Factory Reset]) --> B([2. Boot into Safe Mode])
+    B --> C([3. Complete Initial Setup])
+    C --> D([4. Disable Play Store])
+    D --> E([5. Enable Developer Options])
+    E --> F([6. Restart Tablet])
+    F --> G([7. Install Aurora Store])
+    G --> H([8. Change Wallpaper])
+```
+
+| Step | Action | Required |
+| :---: | :--- | :---: |
+| **1–3** | Reset, enter Safe Mode and complete setup | Yes |
+| **4** | Disable Google Play Store | Yes |
+| **5** | Configure Developer Options and USB debugging | No |
+| **6–8** | Restart, install Aurora Store and personalize | Yes |
 
 <div align="center">
 
@@ -104,17 +125,11 @@ After the factory reset and first reboot:
 1. Wait for the tablet to start.
 2. Press and hold the **Power button** until the power menu appears.
 
-   <p align="center">
-     <img src="Screenshots/Beginner Method/Tablet Android Setup Screen.png" width="320" alt="Power menu with Emergency, Power off and Restart"><br>
-     <sub><i>Power menu</i></sub>
-   </p>
-
 3. You should see options such as:
    - 🚨 Emergency
    - 🔁 Restart
    - ⏻ Power off
-4. **Press and hold the Restart option** on the screen - <i>Long-press <b>Restart</b></i>
-   </p>
+4. **Press and hold the Restart option** on the screen.
 
 5. A confirmation message should appear asking whether you want to reboot into Safe Mode.
 
@@ -148,11 +163,10 @@ If this label is visible, you've successfully entered Safe Mode.
 Now that the tablet is running in Safe Mode, complete the initial Android setup.
 
 1. Tap **Start** on the welcome screen.
-
 2. Follow the initial setup instructions.
-3. Connect to your Wi-Fi network or mobile hotspot when requested.
+3. Connect to a Wi-Fi network or mobile hotspot when requested.
 4. Continue through the setup screens.
-5. Complete the setup and wait until the home screen appears.
+5. Complete setup and wait until the home screen appears.
 
 > [!IMPORTANT]
 > **The moment you reach the home screen, immediately turn OFF Wi-Fi!**
@@ -183,8 +197,13 @@ Now that the tablet is running in Safe Mode, complete the initial Android setup.
 1. Open Settings.
 2. Navigate to **Apps → See all apps → Google Play Store**.
 3. Check the available button.
- 
- <br>
+
+If it displays **Enable**, the Play Store is currently disabled.
+
+<p align="center">
+  <img src="Screenshots/Beginner Method/Google Play Store App Info Screen.png" width="420" alt="Google Play Store App Info screen with the Enable button"><br>
+  <sub><i>The <b>Enable</b> button means the Play Store is disabled</i></sub>
+</p>
 
 > [!TIP]
 > Complete this step as quickly as possible after reaching the home screen. Keep Wi-Fi turned off while configuring the tablet.
@@ -196,7 +215,7 @@ Now that the tablet is running in Safe Mode, complete the initial Android setup.
 
 ---
 
-## 5. ⚙️ Enable Developer Options & USB Debugging (Optional, Must for Advanced method)
+## 5. ⚙️ Enable Developer Options & USB Debugging *(Advanced Method Required)*
 
 After successfully disabling the Play Store, you can configure Developer Options.
 
@@ -209,7 +228,7 @@ After successfully disabling the Play Store, you can configure Developer Options
 5. Enter your PIN or password if requested.
 6. Wait for the confirmation that Developer Options are enabled.
 
-### 🔌 Enable USB Debugging *(optional)*
+### 🔌 Enable USB Debugging *(Required for the Advanced Method)*
 
 1. Return to Settings.
 2. Open **System → Developer options** (the location may vary).
@@ -251,7 +270,7 @@ Aurora Store is an alternative client for accessing applications available throu
 3. Download the latest available APK from an official source.
 4. Open the downloaded APK.
 5. If prompted, allow your browser to install unknown applications.
-6. Complete the installation Make sure it says Aurora store while installing before completion.
+6. Complete the installation. Make sure the installer identifies the app as **Aurora Store**.
 7. Open Aurora Store.
 8. Select **Anonymous** sign-in if you don't want to sign in with a Google account.
 
@@ -264,7 +283,7 @@ You can now browse and download supported applications through Aurora Store.
 
 ---
 
-## 8. 🖼️ Change the Wallpaper (Optional for insanes)
+## 8. 🖼️ Change the Wallpaper *(Optional)*
 
 Let's personalize the tablet.
 
@@ -287,10 +306,6 @@ Let's personalize the tablet.
 **That's it! Your wallpaper is now customized.** 🎨
 
 <div align="right"><a href="#-lava-s91-tablet">⬆ back to top</a></div>
-
----
-
----
 
 <div align="right">
 
