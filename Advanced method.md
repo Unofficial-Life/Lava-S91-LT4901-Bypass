@@ -77,6 +77,9 @@ Before starting, make sure you've already completed:
 
 ### 9.3 🔓 Unlock the Bootloader
 
+> [!WARNING]
+> **Unlocking the bootloader may void your warranty proceed with caution.**
+
 1. Reboot the tablet into the bootloader:
 
    ```bash
