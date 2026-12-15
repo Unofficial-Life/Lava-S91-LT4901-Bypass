@@ -19,6 +19,7 @@
 ![Android](https://img.shields.io/badge/Android-15-3ddc84?style=for-the-badge&logo=android&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Tested-22c55e?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-ec4899?style=for-the-badge)
+[![Telegram: Join the Lava S91 community](https://img.shields.io/badge/Telegram-Join%20the%20community-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Lava_S91)
 
 </div>
 
@@ -67,7 +68,9 @@ Government-distributed devices may include **Mobile Device Management (MDM)** re
 | [**Advanced Method**](Advanced%20method.md) | Bootloader unlock and root with Magisk, KernelSU or APatch | Beginner Method Step 5, PC, USB cable and Android Platform Tools |
 | [**Custom ROM & GSI**](About%20Custom%20ROM.md) | Device-specific ROM status and experimental GSI information | Compatible GSI, bootloader access and recovery preparation |
 
-> 💬 Need help or have a question? Ask the [Lava S91 community on Telegram](https://t.me/Lava_S91).
+> 💬 Need help or have a question ? Join the community:
+>
+> [![Telegram: Join the Lava S91 community](https://img.shields.io/badge/Telegram-Join%20the%20Lava%20S91%20community-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Lava_S91)
 
 > [!IMPORTANT]
 > The beginner method disables Google Play Store access in **Step 4**. Aurora Store is used as an alternative app source in **Step 7**.
