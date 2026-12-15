@@ -136,7 +136,7 @@ General flow (follow your chosen tool's own guide for exact details):
    ```
 
 
-5. Set the active slot to **A**:
+5. Set the active slot to **A** if the patched image is flashed to SLOT A:
 
    ```bash
    fastboot --set-active=a
