@@ -55,6 +55,8 @@ The Lava S91 (LT4901) is an Android 15 tablet distributed through the Uttar Prad
 | Memory | 4 GB RAM |
 | Storage | 64 GB |
 | Battery | 5100 mAh |
+| Firmware build | `LAVA_LT4901_SW_V_V10_HW_V1.0_20261024` |
+| Custom build version | `alps-mp-v0mp-V13.114_P11` |
 
 Government-distributed devices may include **Mobile Device Management (MDM)** restrictions that affect application installation or removal, factory reset, system settings, personalization and device administration. Restrictions vary according to the policies enrolled on the device.
 
