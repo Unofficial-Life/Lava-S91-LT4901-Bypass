@@ -123,7 +123,7 @@ The tablet will restart.
 After the factory reset and first reboot:
 
 1. Wait for the tablet to start.
-2. Press and hold the **Power button** until the power menu appears.
+2. Press and hold the **Power button + volume up** until the power menu appears.
 
 3. You should see options such as:
    - 🚨 Emergency
