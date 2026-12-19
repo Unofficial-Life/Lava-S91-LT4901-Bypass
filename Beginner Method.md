@@ -215,7 +215,7 @@ If it displays **Enable**, the Play Store is currently disabled.
 
 ---
 
-## 5. ⚙️ Enable Developer Options & USB Debugging *(Advanced Method Required)*
+## 5. ⚙️ Enable Developer Options & USB Debugging *(Optional required for Advanced Method)*
 
 After successfully disabling the Play Store, you can configure Developer Options.
 
