@@ -50,6 +50,7 @@ Before starting, make sure you've already completed:
 - [**Beginner Method Step 5**](Beginner%20Method.md#5-️-enable-developer-options--usb-debugging) — **Developer Options** enabled and **USB Debugging** turned on.
 - A **PC** (Windows, macOS, or Linux) with a USB cable.
 - [**Android Platform Tools**](https://developer.android.com/tools/releases/platform-tools) (adb + fastboot) downloaded and extracted.
+- [**Orignal Firmware/Rom**](https://xdaforums.com/attachments/lava_tab_s91_lt4901_mt6768_sw_v_v10_hw_v1-0_261024-zip.6421518/) - download the firmware and extract **_boot.img_** or **_init_boot.img according_** to your preference
 
 > [!CAUTION]
 > Unlocking the bootloader performs **another full factory reset** and will erase everything on the tablet again. Back up anything you've set up since Step 6 of the beginner method.
